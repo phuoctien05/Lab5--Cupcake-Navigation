@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "674955205591",
+    "project_id": "cupcake-firebase-3e073",
+    "storage_bucket": "cupcake-firebase-3e073.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674955205591:android:c67c10d05fad972ba08992",
+        "android_client_info": {
+          "package_name": "com.example.cupcake"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmkiY-TgTN_drcm0NAJRiXfM0WIap5Od0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
